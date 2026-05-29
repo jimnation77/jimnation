@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JIMNATION LLC - Professional Sealcoating & Striping</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f4f4f4;
+}
+
+header {
+    background: linear-gradient(135deg, #111 0%, #222 100%);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+header .contact-info {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    font-weight: bold;
+}
+
+header a {
+    color: #ffcc00;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+header a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+nav {
+    background: #333;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+.hero {
+    background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin: 10px 0;
+}
+
+.hero-cta {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cta-button {
+    background: #ffcc00;
+    color: #000;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background: #ffdd33;
+    transform: scale(1.05);
+}
+
+.section {
+    padding: 60px 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #111;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-box {
+    background: linear-gradient(135deg, #f8f8f8 0%, #eee 100%);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border-left: 4px solid #ffcc00;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.service-box h3 {
+    color: #111;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.service-box p {
+    color: #666;
+    line-height: 1.5;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.contact {
+    background: linear-gradient(135deg, #222 0%, #111 100%);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 8px;
+    margin: 20px;
+}
+
+.contact h2 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.contact-methods {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-method {
+    flex: 1;
+    min-width: 200px;
+}
+
+.contact-method p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.contact-method a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.contact-method a:hover {
+    text-decoration: underline;
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    box-shadow: 0 0 5px #ffcc00;
+    background: #fff;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+button {
+    background: #ffcc00;
+    color: #000;
+    border: none;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #ffdd33;
+    transform: scale(1.02);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    border-top: 2px solid #ffcc00;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    nav a {
+        margin: 0 10px;
+        font-size: 0.95rem;
+    }
+
+    .section {
+        margin: 10px;
+        padding: 40px 20px;
+    }
+
+    .section h2 {
+        font-size: 1.5rem;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-methods {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .cta-button {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>JIMNATION LLC</h1>
+    <p>Professional Sealcoating & Line Striping Services</p>
+    <div class="contact-info">
+        <div>
+            <p>📞 CALL NOW</p>
+            <a href="tel:+14057887208">(405) 788-7208</a>
+        </div>
+        <div>
+            <p>💬 TEXT US</p>
+            <a href="sms:+14058086124">(405) 808-6124</a>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Free Quote</a>
+</nav>
+
+<section class="hero">
+    <h1>Professional Sealcoating & Line Striping</h1>
+    <p>Driveways • Parking Lots • Commercial Properties</p>
+    <div class="hero-cta">
+        <a href="tel:+14057887208" class="cta-button">📞 Call Now</a>
+        <a href="sms:+14058086124" class="cta-button">💬 Text Us</a>
+    </div>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>🛡️ Sealcoating</h3>
+            <p>Protect and extend the life of your asphalt with our professional sealcoating solutions.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>📏 Line Striping</h3>
+            <p>Clean, professional markings for parking lots and driveways with precision application.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>🔧 Crack Filling</h3>
+            <p>Prevent damage and costly repairs with our expert crack filling and maintenance services.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>🏗️ Parking Lot Maintenance</h3>
+            <p>Full service asphalt care solutions to keep your property looking professional.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About JIMNATION LLC</h2>
+    <div class="about-content">
+        <p>
+            We provide high-quality sealcoating and striping services for residential and commercial properties.
+            With years of industry experience, our goal is to deliver durable results and professional service every time.
+            Whether you need preventative maintenance or complete asphalt restoration, JIMNATION LLC is your trusted partner.
+        </p>
+        <p style="margin-top: 20px;">
+            <strong>Serving the Oklahoma area with pride and professionalism.</strong>
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Get a Free Quote</h2>
+
+    <div class="contact-methods">
+        <div class="contact-method">
+            <p>📞 Call Us</p>
+            <a href="tel:+14057887208">(405) 788-7208</a>
+        </div>
+        <div class="contact-method">
+            <p>💬 Text Us</p>
+            <a href="sms:+14058086124">(405) 808-6124</a>
+        </div>
+    </div>
+
+    <div class="form-container">
+        <form action="https://formspree.io/f/xbjwnkzd" method="POST">
+            <input type="hidden" name="_subject" value="NEW QUOTE REQUEST - JIMNATION LLC">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <select name="service" required>
+                <option value="">Select a Service</option>
+                <option value="Sealcoating">Sealcoating</option>
+                <option value="Line Striping">Line Striping</option>
+                <option value="Crack Filling">Crack Filling</option>
+                <option value="Full Maintenance">Full Maintenance</option>
+            </select>
+
+            <select name="property" required>
+                <option value="">Select Property Type</option>
+                <option value="Residential Driveway">Residential Driveway</option>
+                <option value="Commercial Parking Lot">Commercial Parking Lot</option>
+                <option value="Apartment / HOA">Apartment / HOA</option>
+            </select>
+
+            <input type="text" name="size" placeholder="Approximate Size (sq ft)" required>
+
+            <textarea name="details" placeholder="Additional details or questions..."></textarea>
+
+            <button type="submit">Request Free Quote</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 JIMNATION LLC. All rights reserved.</p>
+    <p>Professional Sealcoating & Striping Services | Oklahoma</p>
+</footer>
+
+</body>
+</html>
